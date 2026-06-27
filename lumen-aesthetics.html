@@ -1,0 +1,883 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Lumen Aesthetics &amp; Skin Clinic | Medical Aesthetics Marylebone, London</title>
+<meta name="description" content="Nurse-led medical aesthetics in Marylebone, Central London. Free consultations, natural-looking results. Anti-wrinkle treatments, dermal fillers, skin rejuvenation. Book: 020 7946 0198."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"MedicalBusiness","name":"Lumen Aesthetics & Skin Clinic","telephone":"+442079460198","address":{"@type":"PostalAddress","streetAddress":"8 Welbeck Street","addressLocality":"London","postalCode":"W1G 9YQ","addressCountry":"GB"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"10:00","closes":"18:00"}],"priceRange":"££","aggregateRating":{"@type":"AggregateRating","ratingValue":"4.9","reviewCount":"200"}}</script>
+<style>
+/* ── RESET ── */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#F6F4F1;--surface:#fff;--deep:#1A1916;
+  --accent:#5E7A6D;--acl:#E8EEE9;
+  --stone:#8A8076;--bdr:#E2DED8;--bdrs:#C5C0B8;
+  --serif:'Cormorant Garamond',Georgia,serif;
+  --sans:'Inter',system-ui,sans-serif;
+  --ease-out-expo:cubic-bezier(.16,1,.3,1);
+  --ease-spring:cubic-bezier(.34,1.56,.64,1);
+}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);background:var(--bg);color:var(--deep);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img{display:block;width:100%;object-fit:cover}
+button{font-family:inherit;cursor:pointer;border:none;background:none}
+input,select,textarea{font-family:inherit;font-size:inherit}
+
+/* ── PAGE LOADER ── */
+#loader{position:fixed;inset:0;background:var(--deep);z-index:9999;display:flex;align-items:center;justify-content:center;transition:opacity .6s .3s,visibility .6s .3s}
+#loader.done{opacity:0;visibility:hidden}
+.loader-logo{font-family:var(--serif);font-size:32px;color:#fff;opacity:0;animation:loaderFade 1s var(--ease-out-expo) .1s forwards}
+@keyframes loaderFade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+
+/* ── SCROLL REVEAL ── */
+.reveal{opacity:0;transform:translateY(32px);transition:opacity .75s var(--ease-out-expo),transform .75s var(--ease-out-expo)}
+.reveal.in{opacity:1;transform:none}
+.reveal-left{opacity:0;transform:translateX(-32px);transition:opacity .75s var(--ease-out-expo),transform .75s var(--ease-out-expo)}
+.reveal-left.in{opacity:1;transform:none}
+.reveal-right{opacity:0;transform:translateX(32px);transition:opacity .75s var(--ease-out-expo),transform .75s var(--ease-out-expo)}
+.reveal-right.in{opacity:1;transform:none}
+.reveal-scale{opacity:0;transform:scale(.94);transition:opacity .7s var(--ease-out-expo),transform .7s var(--ease-out-expo)}
+.reveal-scale.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}.d5{transition-delay:.40s}
+
+/* ── LAYOUT ── */
+.wrap{max-width:1100px;margin:0 auto;padding:0 28px}
+section{position:relative}
+.sec{padding:96px 0}
+@media(max-width:768px){.sec{padding:64px 0}.wrap{padding:0 20px}}
+
+/* ── TYPE ── */
+.eyebrow{font-size:10.5px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:10px;display:block}
+.eyebrow--light{color:rgba(255,255,255,.4)}
+h2.display{font-family:var(--serif);font-size:clamp(28px,4.5vw,48px);font-weight:400;letter-spacing:-.015em;line-height:1.12;color:var(--deep);margin-bottom:14px}
+h2.display--light{color:#fff}
+.prose{font-size:16px;line-height:1.78;color:var(--stone)}
+
+/* ── BUTTONS ── */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:500;border-radius:6px;letter-spacing:.01em;cursor:pointer;transition:all .22s var(--ease-out-expo);font-size:14px;padding:13px 26px;white-space:nowrap}
+.btn-p{background:var(--accent);color:#fff;box-shadow:0 1px 2px rgba(94,122,109,.2)}
+.btn-p:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(94,122,109,.38)}
+.btn-p:active{transform:translateY(0);box-shadow:0 2px 8px rgba(94,122,109,.2)}
+.btn-s{background:transparent;color:var(--deep);border:1.5px solid var(--bdrs)}
+.btn-s:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-1px)}
+.btn-sm{font-size:13px;padding:9px 18px}
+.btn-outline-accent{background:transparent;color:var(--accent);border:1.5px solid var(--accent)}
+.btn-outline-accent:hover{background:var(--acl);transform:translateY(-1px)}
+
+/* ══════════════════════════════════
+   HEADER
+══════════════════════════════════ */
+#hdr{position:fixed;top:0;left:0;right:0;z-index:200;height:68px;background:rgba(255,255,255,.9);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid transparent;transition:border-color .3s,box-shadow .3s;animation:hdrSlide .6s var(--ease-out-expo) both}
+@keyframes hdrSlide{from{transform:translateY(-100%);opacity:0}to{transform:none;opacity:1}}
+#hdr.scrolled{border-color:var(--bdr);box-shadow:0 1px 24px rgba(26,25,22,.07)}
+.hdr-inner{display:flex;align-items:center;height:68px;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;flex-shrink:0}
+.logo-mark{width:32px;height:32px;border-radius:50%;background:var(--accent);display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:transform .3s var(--ease-spring)}
+.logo:hover .logo-mark{transform:scale(1.08) rotate(15deg)}
+.logo-text-main{font-family:var(--serif);font-size:17px;font-weight:500;color:var(--deep);line-height:1.15}
+.logo-text-sub{font-size:8px;letter-spacing:.16em;text-transform:uppercase;color:var(--stone);font-weight:500}
+nav.hn{display:flex;gap:26px;margin-left:4px}
+nav.hn a{font-size:13px;color:var(--stone);transition:color .2s;position:relative;padding-bottom:2px}
+nav.hn a::after{content:'';position:absolute;bottom:0;left:0;width:0;height:1px;background:var(--accent);transition:width .25s var(--ease-out-expo)}
+nav.hn a:hover{color:var(--deep)}
+nav.hn a:hover::after{width:100%}
+.hdr-r{margin-left:auto;display:flex;align-items:center;gap:14px}
+.hdr-tel{display:flex;align-items:center;gap:7px;font-size:13px;font-weight:500;color:var(--deep);transition:color .2s}
+.hdr-tel:hover{color:var(--accent)}
+
+/* Mobile menu */
+.menu-btn{display:none;width:40px;height:40px;flex-direction:column;justify-content:center;align-items:center;gap:6px;cursor:pointer;margin-left:auto}
+.menu-btn span{width:22px;height:1.5px;background:var(--deep);border-radius:2px;transition:transform .3s,opacity .3s,width .3s}
+.menu-btn.open span:nth-child(1){transform:translateY(7.5px) rotate(45deg)}
+.menu-btn.open span:nth-child(2){opacity:0;width:0}
+.menu-btn.open span:nth-child(3){transform:translateY(-7.5px) rotate(-45deg)}
+
+.mob-nav{position:fixed;top:68px;left:0;right:0;background:rgba(255,255,255,.97);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid var(--bdr);padding:12px 20px 20px;transform:translateY(-110%);transition:transform .4s var(--ease-out-expo);z-index:199;display:flex;flex-direction:column;gap:4px}
+.mob-nav.open{transform:none}
+.mob-nav a{font-size:16px;color:var(--stone);padding:11px 0;border-bottom:1px solid var(--bdr);transition:color .2s}
+.mob-nav a:last-of-type{border:none}
+.mob-nav a:hover{color:var(--accent)}
+.mob-nav-cta{margin-top:12px;display:flex;gap:10px;flex-direction:column}
+.mob-nav-cta a{width:100%;text-align:center}
+
+@media(max-width:820px){nav.hn,.hdr-tel,.hdr-r .btn{display:none}.menu-btn{display:flex}body{padding-bottom:64px}.mob-bar{display:flex!important}}
+
+/* ══════════════════════════════════
+   HERO
+══════════════════════════════════ */
+#hero{min-height:100svh;padding-top:68px;background:var(--surface);display:flex;flex-direction:column;justify-content:center;overflow:hidden}
+.hero-bg-glow{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 55% 65% at 72% 44%,rgba(94,122,109,.14) 0%,transparent 65%),radial-gradient(ellipse 25% 35% at 15% 85%,rgba(94,122,109,.07) 0%,transparent 60%);animation:glowPulse 7s ease-in-out infinite alternate}
+@keyframes glowPulse{from{opacity:.7}to{opacity:1}}
+.hero-dots{position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(circle,rgba(94,122,109,.15) 1px,transparent 1px);background-size:40px 40px;mask-image:radial-gradient(ellipse 60% 60% at 70% 50%,black 0%,transparent 70%);-webkit-mask-image:radial-gradient(ellipse 60% 60% at 70% 50%,black 0%,transparent 70%);opacity:.4}
+
+.hero-layout{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;padding:52px 0 80px;position:relative;z-index:1}
+@media(max-width:860px){.hero-layout{grid-template-columns:1fr;gap:36px;padding:40px 0 60px}}
+
+/* staggered word reveal */
+.hero-pill{display:inline-flex;align-items:center;gap:7px;background:var(--acl);border:1px solid rgba(94,122,109,.28);border-radius:100px;padding:6px 14px;margin-bottom:22px;animation:pillIn .6s var(--ease-out-expo) .5s both}
+@keyframes pillIn{from{opacity:0;transform:translateY(10px) scale(.96)}to{opacity:1;transform:none;scale:1}}
+.hero-pill-pulse{width:7px;height:7px;border-radius:50%;background:var(--accent);animation:pulseDot 2s ease-in-out infinite}
+@keyframes pulseDot{0%,100%{box-shadow:0 0 0 0 rgba(94,122,109,.4)}50%{box-shadow:0 0 0 6px rgba(94,122,109,0)}}
+.hero-pill span{font-size:11.5px;color:var(--accent);font-weight:500}
+
+.h1-line{overflow:hidden}
+.h1-line span{display:block;animation:lineUp .8s var(--ease-out-expo) both}
+.h1-l1 span{animation-delay:.65s}
+.h1-l2 span{animation-delay:.8s}
+@keyframes lineUp{from{transform:translateY(110%);opacity:0}to{transform:none;opacity:1}}
+
+h1.hero-title{font-family:var(--serif);font-size:clamp(44px,6.5vw,74px);font-weight:400;line-height:1.06;letter-spacing:-.025em;color:var(--deep);margin-bottom:22px}
+h1.hero-title em{font-style:italic;color:var(--accent)}
+.hero-sub{font-size:17px;line-height:1.76;color:var(--stone);max-width:460px;margin-bottom:34px;animation:fadeSlide .8s var(--ease-out-expo) 1s both}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:12px;align-items:center;animation:fadeSlide .7s var(--ease-out-expo) 1.15s both}
+.hero-meta{margin-top:22px;display:flex;gap:16px;flex-wrap:wrap;animation:fadeSlide .6s var(--ease-out-expo) 1.3s both}
+.hero-meta-item{font-size:12px;color:var(--stone);display:flex;align-items:center;gap:5px}
+@keyframes fadeSlide{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+
+/* Hero card (right) */
+.hero-card-wrap{animation:cardIn .9s var(--ease-out-expo) .7s both}
+@keyframes cardIn{from{opacity:0;transform:translateX(40px) scale(.97)}to{opacity:1;transform:none;scale:1}}
+.hero-card{width:100%;max-width:420px;background:linear-gradient(145deg,#fff 0%,var(--acl) 100%);border-radius:20px;border:1px solid rgba(94,122,109,.18);padding:36px;box-shadow:0 24px 64px rgba(26,25,22,.09),0 4px 16px rgba(94,122,109,.08),inset 0 1px 0 rgba(255,255,255,.9);margin:0 auto;position:relative;overflow:hidden}
+.hero-card::before{content:'';position:absolute;top:-80px;right:-80px;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,rgba(94,122,109,.1) 0%,transparent 70%);pointer-events:none}
+.hero-card-img{width:100%;height:200px;border-radius:12px;overflow:hidden;margin-bottom:24px;position:relative}
+.hero-card-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s var(--ease-out-expo)}
+.hero-card:hover .hero-card-img img{transform:scale(1.04)}
+.hero-card-img-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(26,25,22,.35) 0%,transparent 55%);border-radius:12px}
+.hero-card-img-text{position:absolute;bottom:14px;left:16px;color:#fff;font-size:13px;font-weight:500;letter-spacing:.02em}
+.hero-card-title{font-family:var(--serif);font-size:20px;font-weight:400;color:var(--deep);line-height:1.3;margin-bottom:6px}
+.hero-card-sub{font-size:13px;color:var(--stone);line-height:1.6;margin-bottom:24px}
+.stat-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.stat-cell{background:#fff;border-radius:10px;padding:13px 10px;border:1px solid rgba(94,122,109,.12);text-align:center;box-shadow:0 2px 8px rgba(26,25,22,.04);transition:transform .2s var(--ease-out-expo),box-shadow .2s}
+.stat-cell:hover{transform:translateY(-2px);box-shadow:0 6px 18px rgba(26,25,22,.08)}
+.stat-n{font-family:var(--serif);font-size:22px;font-weight:500;color:var(--deep)}
+.stat-l{font-size:10px;color:var(--stone);margin-top:1px;letter-spacing:.02em}
+
+/* ══════════════════════════════════
+   MARQUEE
+══════════════════════════════════ */
+#mq-bar{background:var(--deep);overflow:hidden;border-top:1px solid rgba(255,255,255,.05)}
+.mq-wrap{display:flex;overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.mq-track{display:flex;animation:mq 32s linear infinite;will-change:transform;flex-shrink:0}
+.mq-track:nth-child(2){animation-delay:-16s}
+.mq-wrap:hover .mq-track{animation-play-state:paused}
+@keyframes mq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.mq-item{display:inline-flex;align-items:center;gap:12px;padding:20px 44px;border-right:1px solid rgba(255,255,255,.05);white-space:nowrap;flex-shrink:0}
+.mq-text{font-size:13px;font-weight:500;color:rgba(255,255,255,.65)}
+.mq-badge{font-size:9.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);background:rgba(94,122,109,.18);padding:3px 8px;border-radius:100px}
+.mq-dot{width:4px;height:4px;border-radius:50%;background:rgba(255,255,255,.2);flex-shrink:0}
+
+/* ══════════════════════════════════
+   TREATMENTS — BENTO
+══════════════════════════════════ */
+#treatments{background:var(--bg)}
+.bento{display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:auto;gap:14px}
+@media(max-width:900px){.bento{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.bento{grid-template-columns:1fr}}
+.bc{background:var(--surface);border:1px solid var(--bdr);border-radius:16px;padding:26px;position:relative;overflow:hidden;transition:transform .3s var(--ease-out-expo),box-shadow .3s,border-color .3s}
+.bc:hover{transform:translateY(-4px);box-shadow:0 16px 48px rgba(26,25,22,.1);border-color:rgba(94,122,109,.28)}
+.bc--wide{grid-column:span 2}
+@media(max-width:900px){.bc--wide{grid-column:span 2}}
+@media(max-width:560px){.bc--wide{grid-column:span 1}}
+.bc--dark{background:var(--deep);border-color:transparent}
+.bc--dark .b-tag{color:rgba(94,122,109,.8)}
+.bc--dark .b-name{color:#fff}
+.bc--dark .b-desc{color:rgba(255,255,255,.5)}
+.bc--dark .b-footer{border-color:rgba(255,255,255,.08)}
+.bc--dark .b-time{color:rgba(255,255,255,.3)}
+.bc--dark .b-price{color:rgba(94,122,109,.9)}
+.bc::after{content:'';position:absolute;inset:0;border-radius:16px;opacity:0;background:radial-gradient(circle at 50% -10%,rgba(94,122,109,.1) 0%,transparent 55%);transition:opacity .35s;pointer-events:none}
+.bc:hover::after{opacity:1}
+.b-icon{width:34px;height:34px;border-radius:8px;background:var(--acl);display:flex;align-items:center;justify-content:center;margin-bottom:16px;transition:transform .25s var(--ease-spring)}
+.bc:hover .b-icon{transform:scale(1.1) rotate(6deg)}
+.bc--dark .b-icon{background:rgba(94,122,109,.18)}
+.b-tag{font-size:10px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin-bottom:4px}
+.b-name{font-family:var(--serif);font-size:20px;font-weight:500;color:var(--deep);line-height:1.2;margin-bottom:8px}
+.b-desc{font-size:13.5px;color:var(--stone);line-height:1.75;margin-bottom:18px}
+.b-footer{display:flex;justify-content:space-between;align-items:center;padding-top:14px;border-top:1px solid var(--bdr)}
+.b-time{font-size:11.5px;color:var(--stone)}
+.b-price{font-size:13px;font-weight:600;color:var(--accent)}
+.bc--wide .b-decoration{position:absolute;right:20px;top:50%;transform:translateY(-50%);width:100px;height:100px;border-radius:50%;background:radial-gradient(circle,var(--acl) 0%,transparent 70%);opacity:.5;transition:transform .4s var(--ease-out-expo)}
+.bc--wide:hover .b-decoration{transform:translateY(-50%) scale(1.2)}
+
+/* ══════════════════════════════════
+   WHY US
+══════════════════════════════════ */
+#about{background:var(--surface)}
+.why-layout{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:start}
+@media(max-width:820px){.why-layout{grid-template-columns:1fr;gap:44px}}
+.quote-card{background:var(--acl);border-radius:14px;padding:24px 28px;border-left:3px solid var(--accent);margin-top:26px;position:relative;overflow:hidden;transition:transform .3s var(--ease-out-expo)}
+.quote-card:hover{transform:translateX(4px)}
+.quote-card::after{content:'\201C';position:absolute;right:20px;bottom:-10px;font-family:var(--serif);font-size:80px;color:rgba(94,122,109,.12);line-height:1;pointer-events:none}
+.quote-card blockquote{font-family:var(--serif);font-size:17px;font-style:italic;color:var(--deep);line-height:1.65;position:relative;z-index:1}
+.quote-card cite{display:block;margin-top:12px;font-size:11.5px;color:var(--stone);font-style:normal;font-weight:500}
+.reason-list{display:flex;flex-direction:column}
+.reason{display:flex;gap:16px;padding:22px 0;border-bottom:1px solid var(--bdr)}
+.reason:last-child{border-bottom:none}
+.reason-check{flex-shrink:0;width:28px;height:28px;border-radius:50%;background:var(--acl);display:flex;align-items:center;justify-content:center;margin-top:2px;transition:transform .25s var(--ease-spring),background .2s}
+.reason:hover .reason-check{transform:scale(1.15);background:rgba(94,122,109,.25)}
+.reason h4{font-size:15px;font-weight:500;color:var(--deep);margin-bottom:5px}
+.reason p{font-size:14px;color:var(--stone);line-height:1.7}
+
+/* ══════════════════════════════════
+   HOW IT WORKS
+══════════════════════════════════ */
+#how{background:var(--bg)}
+.how-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+@media(max-width:720px){.how-cards{grid-template-columns:1fr}}
+.how-card{background:var(--surface);border:1px solid var(--bdr);border-radius:16px;padding:34px 26px;position:relative;overflow:hidden;transition:transform .3s var(--ease-out-expo),box-shadow .3s}
+.how-card:hover{transform:translateY(-4px);box-shadow:0 14px 44px rgba(26,25,22,.09)}
+.how-card-ghost{position:absolute;bottom:-16px;right:12px;font-family:var(--serif);font-size:100px;font-weight:300;color:var(--accent);opacity:.06;line-height:1;pointer-events:none;transition:opacity .3s,transform .3s var(--ease-out-expo)}
+.how-card:hover .how-card-ghost{opacity:.1;transform:translateY(-4px)}
+.how-num{font-family:var(--serif);font-size:40px;font-weight:300;color:var(--accent);opacity:.38;line-height:1;margin-bottom:16px}
+.how-title{font-family:var(--serif);font-size:21px;font-weight:500;color:var(--deep);margin-bottom:10px}
+.how-desc{font-size:14px;color:var(--stone);line-height:1.75}
+/* connector dots between cards */
+.how-connector{display:flex;align-items:center;justify-content:center}
+@media(max-width:720px){.how-connector{display:none}}
+
+/* ══════════════════════════════════
+   RESULTS — real photos
+══════════════════════════════════ */
+#results{background:var(--surface)}
+.results-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+@media(max-width:900px){.results-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:500px){.results-grid{grid-template-columns:1fr}}
+.r-card{background:var(--bg);border-radius:14px;border:1px solid var(--bdr);overflow:hidden;transition:transform .3s var(--ease-out-expo),box-shadow .3s}
+.r-card:hover{transform:translateY(-4px);box-shadow:0 16px 44px rgba(26,25,22,.1)}
+.r-img{height:220px;overflow:hidden;position:relative}
+.r-img img{width:100%;height:100%;object-fit:cover;transition:transform .6s var(--ease-out-expo)}
+.r-card:hover .r-img img{transform:scale(1.06)}
+.r-img-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(26,25,22,.45) 0%,rgba(26,25,22,0) 50%)}
+.r-badge{position:absolute;top:12px;left:12px;background:rgba(255,255,255,.92);backdrop-filter:blur(6px);border-radius:100px;padding:4px 10px;font-size:9.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
+.r-body{padding:18px}
+.r-treat{font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:5px}
+.r-title{font-size:15px;font-weight:500;color:var(--deep);margin-bottom:5px;line-height:1.3}
+.r-desc{font-size:13px;color:var(--stone);line-height:1.65}
+
+/* ══════════════════════════════════
+   REVIEWS — scrolling strip + photos
+══════════════════════════════════ */
+#reviews{background:var(--deep);padding:96px 0}
+@media(max-width:768px){#reviews{padding:64px 0}}
+.rv-hd{text-align:center;margin-bottom:56px}
+.rv-hd h2{font-family:var(--serif);font-size:clamp(28px,4.5vw,48px);font-weight:400;color:#fff;margin-bottom:12px}
+.rv-stars-row{display:flex;justify-content:center;align-items:center;gap:6px;margin-top:10px}
+.rv-stars{color:#E8C84A;font-size:20px;letter-spacing:2px}
+.rv-stars-lbl{font-size:13px;color:rgba(255,255,255,.5)}
+.rv-strip-outer{overflow:hidden;mask-image:linear-gradient(90deg,transparent 0%,#000 4%,#000 96%,transparent 100%);-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 4%,#000 96%,transparent 100%)}
+.rv-strip{display:flex;animation:rvMove 42s linear infinite;will-change:transform;width:max-content}
+.rv-strip:hover{animation-play-state:paused}
+@keyframes rvMove{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.rv-card{flex-shrink:0;width:320px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:24px;margin-right:14px;transition:background .3s,transform .3s var(--ease-out-expo)}
+.rv-card:hover{background:rgba(255,255,255,.1);transform:translateY(-3px)}
+.rv-top{display:flex;align-items:center;gap:12px;margin-bottom:16px}
+.rv-avatar{width:42px;height:42px;border-radius:50%;overflow:hidden;border:2px solid rgba(94,122,109,.4);flex-shrink:0}
+.rv-avatar img{width:100%;height:100%;object-fit:cover}
+.rv-name{font-weight:500;color:#fff;font-size:14px;line-height:1.2}
+.rv-treat{font-size:11px;color:rgba(255,255,255,.38);margin-top:2px}
+.rv-card-stars{color:#E8C84A;font-size:12px;letter-spacing:1px;margin-left:auto;flex-shrink:0;align-self:flex-start}
+.rv-text{font-size:13.5px;color:rgba(255,255,255,.68);line-height:1.78;font-style:italic}
+.rv-disc{text-align:center;margin-top:32px;font-size:11px;color:rgba(255,255,255,.18)}
+
+/* ══════════════════════════════════
+   FAQ
+══════════════════════════════════ */
+#faq{background:var(--bg)}
+.faq-layout{display:grid;grid-template-columns:1fr 1.4fr;gap:72px;align-items:start}
+@media(max-width:820px){.faq-layout{grid-template-columns:1fr;gap:44px}}
+.faq-sticky{position:sticky;top:96px}
+@media(max-width:820px){.faq-sticky{position:static}}
+.faq-item{border-bottom:1px solid var(--bdr)}
+.faq-btn{width:100%;text-align:left;padding:20px 0;background:none;border:none;display:flex;justify-content:space-between;align-items:center;gap:16px;cursor:pointer}
+.faq-btn-text{font-size:15px;font-weight:500;color:var(--deep);line-height:1.4;transition:color .2s;text-align:left}
+.faq-btn[aria-expanded="true"] .faq-btn-text{color:var(--accent)}
+.faq-icon-ring{flex-shrink:0;width:26px;height:26px;border-radius:50%;border:1.5px solid var(--bdrs);display:flex;align-items:center;justify-content:center;transition:transform .28s var(--ease-out-expo),border-color .2s,background .2s}
+.faq-btn[aria-expanded="true"] .faq-icon-ring{transform:rotate(45deg);border-color:var(--accent);background:var(--acl)}
+.faq-btn[aria-expanded="true"] .fq-svg-line{stroke:var(--accent)}
+.fq-svg-line{transition:stroke .2s;stroke:#8A8076}
+.faq-body{max-height:0;overflow:hidden;transition:max-height .4s var(--ease-out-expo)}
+.faq-body.open{max-height:400px}
+.faq-body p{font-size:14px;color:var(--stone);line-height:1.82;padding-bottom:22px}
+
+/* ══════════════════════════════════
+   CONTACT
+══════════════════════════════════ */
+#contact{background:var(--surface)}
+.contact-layout{display:grid;grid-template-columns:1fr 1fr;gap:64px}
+@media(max-width:820px){.contact-layout{grid-template-columns:1fr;gap:44px}}
+.contact-info-rows{display:flex;flex-direction:column;gap:22px;margin-top:32px}
+.ci-row{display:flex;gap:16px;align-items:flex-start}
+.ci-icon{width:40px;height:40px;flex-shrink:0;background:var(--acl);border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:17px;transition:transform .25s var(--ease-spring)}
+.ci-row:hover .ci-icon{transform:scale(1.08) rotate(5deg)}
+.ci-lbl{font-size:11px;color:var(--stone);margin-bottom:3px;font-weight:500;letter-spacing:.02em}
+.ci-val{font-size:14px;color:var(--deep);line-height:1.55}
+.form-shell{background:var(--bg);border-radius:18px;padding:36px;border:1px solid var(--bdr);transition:box-shadow .3s}
+.form-shell:focus-within{box-shadow:0 0 0 4px rgba(94,122,109,.1)}
+.form-title{font-family:var(--serif);font-size:24px;color:var(--deep);margin-bottom:4px}
+.form-sub{font-size:13px;color:var(--stone);margin-bottom:24px}
+.form-stack{display:flex;flex-direction:column;gap:14px}
+.f-label{display:block;font-size:11.5px;font-weight:500;color:var(--stone);margin-bottom:5px;letter-spacing:.03em}
+.f-input{width:100%;padding:12px 14px;border:1.5px solid var(--bdrs);border-radius:8px;font-size:14px;color:var(--deep);background:#fff;outline:none;transition:border-color .2s,box-shadow .2s}
+.f-input:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(94,122,109,.12)}
+select.f-input{cursor:pointer;appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='11' height='11' viewBox='0 0 11 11'%3E%3Cpath d='M2 3.5l3.5 4 3.5-4' stroke='%238A8076' stroke-width='1.2' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;padding-right:36px}
+.f-submit{width:100%;background:var(--accent);color:#fff;padding:14px;border:none;border-radius:8px;font-size:14px;font-weight:500;cursor:pointer;margin-top:6px;transition:transform .22s var(--ease-out-expo),box-shadow .22s}
+.f-submit:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(94,122,109,.32)}
+.f-submit:active{transform:none}
+.f-privacy{font-size:11px;color:var(--stone);text-align:center;line-height:1.6;margin-top:10px}
+#fs{display:none;text-align:center;padding:32px 0}
+#fs.show{display:block}
+.success-ring{width:56px;height:56px;border-radius:50%;background:var(--acl);border:2px solid rgba(94,122,109,.3);margin:0 auto 18px;display:flex;align-items:center;justify-content:center;animation:scaleIn .5s var(--ease-spring) both}
+@keyframes scaleIn{from{transform:scale(0)}to{transform:scale(1)}}
+
+/* ══════════════════════════════════
+   FOOTER
+══════════════════════════════════ */
+footer{background:#0E0D0B;padding:68px 0 32px}
+.ft-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:40px;margin-bottom:52px}
+@media(max-width:860px){.ft-grid{grid-template-columns:1fr 1fr;gap:36px}}
+@media(max-width:480px){.ft-grid{grid-template-columns:1fr}}
+.ft-logo-row{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+.ft-mark{width:28px;height:28px;border-radius:50%;background:var(--accent);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.ft-name{font-family:var(--serif);font-size:15px;color:#fff;font-weight:400}
+.ft-desc{font-size:13px;color:rgba(255,255,255,.32);line-height:1.78;max-width:240px}
+.ft-socials{margin-top:18px;display:flex;gap:8px;flex-wrap:wrap}
+.ft-social{font-size:11px;color:rgba(255,255,255,.32);padding:5px 12px;border:1px solid rgba(255,255,255,.1);border-radius:4px;transition:color .2s,border-color .2s,transform .2s}
+.ft-social:hover{color:#fff;border-color:rgba(255,255,255,.3);transform:translateY(-2px)}
+.ft-h{font-size:10px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.25);margin-bottom:16px;display:block}
+.ft-info{margin-bottom:12px}
+.ft-info-sub{font-size:11px;color:rgba(255,255,255,.28);margin-bottom:2px}
+.ft-info-val{font-size:13px;color:rgba(255,255,255,.7);line-height:1.55}
+.ft-info-val a{color:rgba(255,255,255,.7);transition:color .2s}
+.ft-info-val a:hover{color:#fff}
+.ft-links{display:flex;flex-direction:column;gap:9px}
+.ft-links a{font-size:13px;color:rgba(255,255,255,.35);transition:color .2s,transform .2s;display:inline-block}
+.ft-links a:hover{color:rgba(255,255,255,.8);transform:translateX(3px)}
+.ft-creds{display:flex;flex-direction:column;gap:10px}
+.ft-cred{display:flex;gap:8px;align-items:flex-start}
+.ft-ck{color:var(--accent);flex-shrink:0;font-size:11px;margin-top:1px}
+.ft-ct{font-size:13px;color:rgba(255,255,255,.35);line-height:1.45}
+.ft-bar{border-top:1px solid rgba(255,255,255,.05);padding-top:24px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+.ft-bar p{font-size:11px;color:rgba(255,255,255,.18)}
+
+/* ══════════════════════════════════
+   MOBILE STICKY BAR
+══════════════════════════════════ */
+.mob-bar{display:none;position:fixed;bottom:0;left:0;right:0;z-index:300;border-top:1px solid rgba(255,255,255,.07)}
+.mob-bar a{flex:1;display:flex;align-items:center;justify-content:center;padding:17px;font-size:13.5px;font-weight:500;transition:opacity .2s}
+.mob-bar a:active{opacity:.8}
+.mob-call{background:var(--deep);color:#fff;gap:7px}
+.mob-book{background:var(--accent);color:#fff}
+
+/* ══════════════════════════════════
+   COUNTER ANIMATION
+══════════════════════════════════ */
+.count-target{transition:color .2s}
+</style>
+</head>
+<body>
+
+<!-- PAGE LOADER -->
+<div id="loader"><span class="loader-logo">Lumen</span></div>
+
+<!-- HEADER -->
+<header id="hdr">
+  <div class="wrap hdr-inner">
+    <a href="#" class="logo" aria-label="Lumen Aesthetics home">
+      <div class="logo-mark">
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+          <circle cx="7" cy="7" r="2.5" fill="white"/>
+          <path d="M7 1v12M1 7h12" stroke="white" stroke-width="1.1" stroke-linecap="round" opacity=".35"/>
+        </svg>
+      </div>
+      <div><div class="logo-text-main">Lumen</div><div class="logo-text-sub">Aesthetics &amp; Skin Clinic</div></div>
+    </a>
+    <nav class="hn" aria-label="Main">
+      <a href="#treatments">Treatments</a><a href="#about">About</a>
+      <a href="#results">Results</a><a href="#reviews">Reviews</a><a href="#faq">FAQ</a>
+    </nav>
+    <div class="hdr-r">
+      <a href="tel:02079460198" class="hdr-tel">
+        <svg width="13" height="13" viewBox="0 0 13 13" fill="#5E7A6D"><path d="M11.5 9.5c0 .25-.07.5-.2.74-.13.24-.3.46-.5.64-.36.36-.78.54-1.22.54-.27 0-.55-.06-.84-.18-.29-.12-.58-.28-.87-.5-.29-.21-.57-.44-.84-.7L4.5 7.5C4.22 7.22 3.97 6.93 3.75 6.63 3.53 6.33 3.35 6.03 3.2 5.72c-.15-.31-.26-.62-.32-.94C2.82 4.46 2.78 4.15 2.78 3.86c0-.42.1-.82.3-1.18.2-.36.48-.66.87-.9.17-.1.35-.16.54-.16.19 0 .38.06.54.2l1.77 1.77c.15.15.23.32.23.5 0 .15-.06.3-.17.44L6.3 5.1c.27.5.62 1 1.08 1.46.46.46.96.82 1.5 1.08l.67-.56c.13-.1.28-.15.44-.15.18 0 .35.08.5.23l1.77 1.77c.14.16.2.35.2.57z"/></svg>
+        020 7946 0198
+      </a>
+      <a href="#contact" class="btn btn-p btn-sm">Book a Consultation</a>
+    </div>
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- MOBILE NAV -->
+<nav class="mob-nav" id="mobNav" aria-label="Mobile navigation">
+  <a href="#treatments" class="mob-link">Treatments</a>
+  <a href="#about" class="mob-link">About</a>
+  <a href="#results" class="mob-link">Results</a>
+  <a href="#reviews" class="mob-link">Reviews</a>
+  <a href="#faq" class="mob-link">FAQ</a>
+  <div class="mob-nav-cta">
+    <a href="tel:02079460198" class="btn btn-s" style="width:100%;justify-content:center">📞 020 7946 0198</a>
+    <a href="#contact" class="btn btn-p" style="width:100%;justify-content:center">Book Free Consultation</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg-glow"></div>
+  <div class="hero-dots"></div>
+  <div class="wrap">
+    <div class="hero-layout">
+      <div>
+        <div class="hero-pill">
+          <div class="hero-pill-pulse"></div>
+          <span>Nurse-led clinic &nbsp;·&nbsp; 4.9★ rated &nbsp;·&nbsp; NMC-registered prescriber</span>
+        </div>
+        <h1 class="hero-title">
+          <div class="h1-line h1-l1"><span>Feel confident</span></div>
+          <div class="h1-line h1-l2"><span><em>in your own skin</em></span></div>
+        </h1>
+        <p class="hero-sub">Medical aesthetics treatments tailored to you — delivered by a qualified nurse prescriber with 8+ years of experience. Natural results, every time.</p>
+        <div class="hero-ctas">
+          <a href="#contact" class="btn btn-p">Book Free Consultation</a>
+          <a href="tel:02079460198" class="btn btn-s">
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="#5E7A6D"><path d="M12 9.5c0 .25-.07.5-.2.74-.13.24-.3.46-.5.64-.36.36-.78.54-1.22.54-.27 0-.55-.06-.84-.18-.29-.12-.58-.28-.87-.5L4.5 7.5C4.22 7.22 3.97 6.93 3.75 6.63 3.53 6.33 3.35 6.03 3.2 5.72c-.15-.31-.26-.62-.32-.94C2.82 4.46 2.78 4.15 2.78 3.86c0-.42.1-.82.3-1.18.2-.36.48-.66.87-.9.17-.1.35-.16.54-.16.19 0 .38.06.54.2l1.77 1.77c.15.15.23.32.23.5 0 .15-.06.3-.17.44l-.47.56c.27.5.62 1 1.08 1.46.46.46.96.82 1.5 1.08l.67-.56c.13-.1.28-.15.44-.15.18 0 .35.08.5.23l1.77 1.77c.14.16.2.35.2.57z"/></svg>
+            020 7946 0198
+          </a>
+        </div>
+        <div class="hero-meta">
+          <span class="hero-meta-item">📍 Welbeck Street, Marylebone W1</span>
+          <span class="hero-meta-item">🕐 Tue–Sat · 10am–6pm</span>
+        </div>
+      </div>
+
+      <div class="hero-card-wrap">
+        <div class="hero-card">
+          <div class="hero-card-img">
+            <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=800&h=500&fit=crop&auto=format&q=80" alt="Clinic treatment room" loading="lazy"/>
+            <div class="hero-card-img-overlay"></div>
+            <span class="hero-card-img-text">Lumen Clinic, Marylebone</span>
+          </div>
+          <p class="hero-card-title">Your first consultation<br>is completely free</p>
+          <p class="hero-card-sub">No pressure, no obligation — just an honest conversation about what's right for you.</p>
+          <div class="stat-grid">
+            <div class="stat-cell"><div class="stat-n"><span class="count-target" data-target="8" data-suffix="+">0</span></div><div class="stat-l">Years experience</div></div>
+            <div class="stat-cell"><div class="stat-n">4.9★</div><div class="stat-l">Average rating</div></div>
+            <div class="stat-cell"><div class="stat-n"><span class="count-target" data-target="2000" data-suffix="+">0</span></div><div class="stat-l">Treatments</div></div>
+            <div class="stat-cell"><div class="stat-n">NMC</div><div class="stat-l">Registered</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE BAR -->
+<section id="mq-bar">
+  <div class="mq-wrap">
+    <div class="mq-track" id="mq1"></div>
+    <div class="mq-track" id="mq2"></div>
+  </div>
+</section>
+
+<!-- TREATMENTS BENTO -->
+<section id="treatments" class="sec">
+  <div class="wrap">
+    <div class="reveal" style="max-width:520px;margin-bottom:48px">
+      <span class="eyebrow">What we offer</span>
+      <h2 class="display">Treatments designed<br>for real results</h2>
+      <p class="prose">Every treatment at Lumen is delivered by a qualified nurse prescriber — not a beautician. That distinction matters more than any product or brand.</p>
+    </div>
+    <div class="bento">
+      <div class="bc bc--wide reveal">
+        <div class="b-decoration"></div>
+        <div class="b-icon"><div style="width:14px;height:2px;background:var(--accent);border-radius:1px"></div></div>
+        <p class="b-tag">Relax, refresh, renew</p>
+        <h3 class="b-name">Anti-Wrinkle Treatment</h3>
+        <p class="b-desc">Smooth fine lines and prevent new ones forming — without freezing your expression. Precise, low-dose technique preserves natural movement while creating a visibly rested appearance. Our most requested treatment.</p>
+        <div class="b-footer"><span class="b-time">30–45 min</span><span class="b-price">From £180</span></div>
+      </div>
+      <div class="bc reveal d1">
+        <div class="b-icon"><div style="width:14px;height:2px;background:var(--accent);border-radius:1px"></div></div>
+        <p class="b-tag">Restore &amp; redefine</p>
+        <h3 class="b-name">Dermal Fillers</h3>
+        <p class="b-desc">Restore lost volume, soften deep lines, and define contours with premium hyaluronic acid fillers. Subtle, buildable, and fully reversible.</p>
+        <div class="b-footer"><span class="b-time">45–60 min</span><span class="b-price">From £280</span></div>
+      </div>
+      <div class="bc reveal d1">
+        <div class="b-icon"><div style="width:14px;height:2px;background:var(--accent);border-radius:1px"></div></div>
+        <p class="b-tag">Your best skin</p>
+        <h3 class="b-name">Skin Rejuvenation</h3>
+        <p class="b-desc">Medical-grade facials targeted to your skin's specific needs — visible results from the very first session.</p>
+        <div class="b-footer"><span class="b-time">60–75 min</span><span class="b-price">From £120</span></div>
+      </div>
+      <div class="bc reveal d2">
+        <div class="b-icon"><div style="width:14px;height:2px;background:var(--accent);border-radius:1px"></div></div>
+        <p class="b-tag">Resurface. Reveal.</p>
+        <h3 class="b-name">Chemical Peels</h3>
+        <p class="b-desc">Clinically proven peels that improve texture, tone, and clarity — from gentle lunchtime peels to deeper resurfacing.</p>
+        <div class="b-footer"><span class="b-time">45–60 min</span><span class="b-price">From £90</span></div>
+      </div>
+      <div class="bc reveal d2">
+        <div class="b-icon"><div style="width:14px;height:2px;background:var(--accent);border-radius:1px"></div></div>
+        <p class="b-tag">Smooth, lasting freedom</p>
+        <h3 class="b-name">Laser Hair Removal</h3>
+        <p class="b-desc">Permanent hair reduction with medical-grade laser technology, tailored to your skin tone and hair type.</p>
+        <div class="b-footer"><span class="b-time">15–60 min</span><span class="b-price">From £60</span></div>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:40px" class="reveal">
+      <p class="prose" style="font-size:14px;margin-bottom:16px">Not sure which treatment is right for you?</p>
+      <a href="#contact" class="btn btn-outline-accent">Book a free consultation — we'll guide you</a>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section id="about" class="sec" style="background:var(--surface)">
+  <div class="wrap">
+    <div class="why-layout">
+      <div class="reveal-left">
+        <span class="eyebrow">Why Lumen</span>
+        <h2 class="display">A clinic that puts<br>your safety first</h2>
+        <p class="prose">In an unregulated industry, your choice of practitioner is everything. At Lumen, your treatment is always performed by a medically trained professional — someone who understands anatomy, can recognise complications, and knows how to prevent them.</p>
+        <div class="quote-card">
+          <blockquote>"Medical aesthetics is not a beauty treatment. It requires clinical skill, anatomical knowledge, and sound judgement. That's what I bring to every patient."</blockquote>
+          <cite>— Lead Practitioner, NMC-Registered Aesthetic Nurse Prescriber</cite>
+        </div>
+      </div>
+      <div class="reason-list reveal-right">
+        <div class="reason">
+          <div class="reason-check"><svg width="13" height="13" viewBox="0 0 13 13" fill="none"><path d="M2 6.5L5 9.5l6-6" stroke="#5E7A6D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <div><h4>Free initial consultation</h4><p>We never sell treatments on the first visit. Your consultation is a genuine conversation — no obligation, ever.</p></div>
+        </div>
+        <div class="reason">
+          <div class="reason-check"><svg width="13" height="13" viewBox="0 0 13 13" fill="none"><path d="M2 6.5L5 9.5l6-6" stroke="#5E7A6D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <div><h4>Qualified medical practitioner</h4><p>NMC-registered aesthetic nurse prescriber with 8+ years of experience — not a beautician. This distinction matters most.</p></div>
+        </div>
+        <div class="reason">
+          <div class="reason-check"><svg width="13" height="13" viewBox="0 0 13 13" fill="none"><path d="M2 6.5L5 9.5l6-6" stroke="#5E7A6D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <div><h4>Natural-results philosophy</h4><p>We turn away more patients than you'd think. If a treatment won't enhance you authentically, we'll say so.</p></div>
+        </div>
+        <div class="reason">
+          <div class="reason-check"><svg width="13" height="13" viewBox="0 0 13 13" fill="none"><path d="M2 6.5L5 9.5l6-6" stroke="#5E7A6D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <div><h4>Premium products only</h4><p>CE-marked, clinically validated products from established pharmaceutical brands only. No grey-market fillers, ever.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section id="how" class="sec">
+  <div class="wrap">
+    <div style="text-align:center;max-width:480px;margin:0 auto 56px" class="reveal">
+      <span class="eyebrow">The process</span>
+      <h2 class="display">How it works</h2>
+      <p class="prose">From first enquiry to glowing results — here's exactly what to expect.</p>
+    </div>
+    <div class="how-cards">
+      <div class="how-card reveal" ><div class="how-card-ghost">01</div><div class="how-num">01</div><h3 class="how-title">Free Consultation</h3><p class="how-desc">An unhurried conversation about your goals, medical history, and what you'd like to change — or enhance. No charge, no pressure, no commitment.</p></div>
+      <div class="how-card reveal d1"><div class="how-card-ghost">02</div><div class="how-num">02</div><h3 class="how-title">Personalised Plan</h3><p class="how-desc">A plan specific to your face, concerns, and budget — with honest guidance on timelines. Full price confirmed before anything begins.</p></div>
+      <div class="how-card reveal d2"><div class="how-card-ghost">03</div><div class="how-num">03</div><h3 class="how-title">Treatment &amp; Aftercare</h3><p class="how-desc">Performed with precision in a calm, clinical setting. Clear aftercare provided and we're available for any follow-up — always.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- RESULTS — REAL PHOTOS -->
+<section id="results" class="sec" style="background:var(--surface)">
+  <div class="wrap">
+    <div class="reveal" style="max-width:500px;margin-bottom:48px">
+      <span class="eyebrow">Real outcomes</span>
+      <h2 class="display">The kind of results<br>we're known for</h2>
+      <p class="prose">Natural, confidence-enhancing improvements that complement your features. Our results look like you — only better-rested.</p>
+    </div>
+    <div class="results-grid">
+      <div class="r-card reveal">
+        <div class="r-img">
+          <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=400&h=440&fit=crop&crop=face&auto=format&q=80" alt="Patient with refreshed, natural appearance after anti-wrinkle treatment" loading="lazy"/>
+          <div class="r-img-overlay"></div>
+          <span class="r-badge">Anti-Wrinkle</span>
+        </div>
+        <div class="r-body">
+          <p class="r-treat">Anti-Wrinkle Treatment</p>
+          <h4 class="r-title">Refreshed, rested appearance</h4>
+          <p class="r-desc">Still expressive, never frozen — exactly as it should be</p>
+        </div>
+      </div>
+      <div class="r-card reveal d1">
+        <div class="r-img">
+          <img src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?w=400&h=440&fit=crop&crop=face&auto=format&q=80" alt="Patient with natural-looking lip enhancement results" loading="lazy"/>
+          <div class="r-img-overlay"></div>
+          <span class="r-badge">Lip Enhancement</span>
+        </div>
+        <div class="r-body">
+          <p class="r-treat">Dermal Fillers</p>
+          <h4 class="r-title">Natural definition and volume</h4>
+          <p class="r-desc">Subtle projection that enhances, not overcorrects</p>
+        </div>
+      </div>
+      <div class="r-card reveal d2">
+        <div class="r-img">
+          <img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?w=400&h=440&fit=crop&crop=face&auto=format&q=80" alt="Patient with glowing, rejuvenated skin" loading="lazy"/>
+          <div class="r-img-overlay"></div>
+          <span class="r-badge">Skin Rejuvenation</span>
+        </div>
+        <div class="r-body">
+          <p class="r-treat">Skin Rejuvenation Facial</p>
+          <h4 class="r-title">Glowing, even-toned skin</h4>
+          <p class="r-desc">Brighter and clearer after a course of treatment</p>
+        </div>
+      </div>
+      <div class="r-card reveal d3">
+        <div class="r-img">
+          <img src="https://images.unsplash.com/photo-1544717305-2782549b5136?w=400&h=440&fit=crop&crop=face&auto=format&q=80" alt="Patient confident after aesthetic treatment" loading="lazy"/>
+          <div class="r-img-overlay"></div>
+          <span class="r-badge">Cheek Contouring</span>
+        </div>
+        <div class="r-body">
+          <p class="r-treat">Cheek Contouring</p>
+          <h4 class="r-title">Lifted, structured definition</h4>
+          <p class="r-desc">Restored symmetry and volume — results that age well</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews">
+  <div class="rv-hd reveal">
+    <span class="eyebrow eyebrow--light">What patients say</span>
+    <h2>Trusted by patients across<br>Central London</h2>
+    <div class="rv-stars-row"><span class="rv-stars">★★★★★</span><span class="rv-stars-lbl">4.9 average · 200+ reviews</span></div>
+  </div>
+  <div class="rv-strip-outer">
+    <div class="rv-strip" id="rv-strip"></div>
+  </div>
+  <p class="rv-disc">* Placeholder testimonials — replace with verified patient reviews before launch.</p>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="sec">
+  <div class="wrap">
+    <div class="faq-layout">
+      <div class="faq-sticky reveal-left">
+        <span class="eyebrow">Common questions</span>
+        <h2 class="display">Your questions,<br>answered honestly</h2>
+        <p class="prose" style="margin-bottom:28px">These are the real questions that stop people from booking. We believe in answering them directly.</p>
+        <a href="#contact" class="btn btn-p">Still unsure? Book a free call</a>
+      </div>
+      <div id="faq-list">
+        <div class="faq-item reveal"><button class="faq-btn" aria-expanded="false"><span class="faq-btn-text">Will it look natural?</span><span class="faq-icon-ring"><svg width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M5 1v8M1 5h8" stroke-width="1.5" stroke-linecap="round" class="fq-svg-line"/></svg></span></button><div class="faq-body"><p>Yes — and that's our most important promise. We use very precise, conservative amounts and assess your face individually. Our philosophy is to enhance, never transform. We want people to notice you look well-rested — not that you've had anything done. If a result wouldn't look natural for your face, we simply won't do it.</p></div></div>
+        <div class="faq-item reveal d1"><button class="faq-btn" aria-expanded="false"><span class="faq-btn-text">Is it safe?</span><span class="faq-icon-ring"><svg width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M5 1v8M1 5h8" stroke-width="1.5" stroke-linecap="round" class="fq-svg-line"/></svg></span></button><div class="faq-body"><p>At Lumen, your treatment is always performed by an NMC-registered nurse prescriber — someone with clinical training who understands anatomy and can safely manage any complications. We only use CE-marked, regulated products and follow strict clinical protocols. Safety is the non-negotiable baseline at this clinic, not an afterthought.</p></div></div>
+        <div class="faq-item reveal d2"><button class="faq-btn" aria-expanded="false"><span class="faq-btn-text">How much does it cost?</span><span class="faq-icon-ring"><svg width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M5 1v8M1 5h8" stroke-width="1.5" stroke-linecap="round" class="fq-svg-line"/></svg></span></button><div class="faq-body"><p>Anti-wrinkle treatments start from £180, dermal fillers from £280, facials from £120, and chemical peels from £90. Your exact cost is discussed during your free consultation — we don't hide fees or upsell on the day. You'll know the full price before we begin.</p></div></div>
+        <div class="faq-item reveal"><button class="faq-btn" aria-expanded="false"><span class="faq-btn-text">Do I need a consultation first?</span><span class="faq-icon-ring"><svg width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M5 1v8M1 5h8" stroke-width="1.5" stroke-linecap="round" class="fq-svg-line"/></svg></span></button><div class="faq-body"><p>Yes — and it's genuinely in your interest. Your free consultation lets us assess your skin, understand your goals, and check your medical history. This isn't a box-ticking exercise; it's how we ensure your treatment is safe, appropriate, and likely to give you the results you're hoping for.</p></div></div>
+        <div class="faq-item reveal d1"><button class="faq-btn" aria-expanded="false"><span class="faq-btn-text">I'm completely new to aesthetics. Where do I start?</span><span class="faq-icon-ring"><svg width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M5 1v8M1 5h8" stroke-width="1.5" stroke-linecap="round" class="fq-svg-line"/></svg></span></button><div class="faq-body"><p>Start with a free consultation — that's exactly what it's for. You don't need to know what you want beforehand, and you don't need to commit to anything. We'll talk about your concerns, show you what's possible, and give you honest advice. Most first-time patients tell us the conversation alone was reassuring.</p></div></div>
+        <div class="faq-item reveal d2"><button class="faq-btn" aria-expanded="false"><span class="faq-btn-text">How long do results last?</span><span class="faq-icon-ring"><svg width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M5 1v8M1 5h8" stroke-width="1.5" stroke-linecap="round" class="fq-svg-line"/></svg></span></button><div class="faq-body"><p>Anti-wrinkle treatments typically last 3–4 months, improving with regular treatment over time. Hyaluronic acid fillers last 9–18 months depending on the area and product. Skin treatments show progressive improvement over a course, with maintenance every few months.</p></div></div>
+        <div class="faq-item reveal"><button class="faq-btn" aria-expanded="false"><span class="faq-btn-text">What if something goes wrong?</span><span class="faq-icon-ring"><svg width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M5 1v8M1 5h8" stroke-width="1.5" stroke-linecap="round" class="fq-svg-line"/></svg></span></button><div class="faq-body"><p>Our treatments are performed by a qualified medical professional precisely because complications — while rare — can happen. We carry emergency treatments for adverse events, are trained to manage them, and provide clear aftercare instructions. We're always available to speak to you after treatment.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="sec" style="background:var(--surface)">
+  <div class="wrap">
+    <div class="contact-layout">
+      <div class="reveal-left">
+        <span class="eyebrow">Get in touch</span>
+        <h2 class="display">Book your free<br>consultation</h2>
+        <p class="prose">Your first appointment is completely free with no obligation. We'll listen, advise, and let you decide in your own time.</p>
+        <div class="contact-info-rows">
+          <div class="ci-row"><div class="ci-icon">📞</div><div><p class="ci-lbl">Call us</p><p class="ci-val"><a href="tel:02079460198" style="font-family:var(--serif);font-size:19px;font-weight:500">020 7946 0198</a></p></div></div>
+          <div class="ci-row"><div class="ci-icon">📍</div><div><p class="ci-lbl">Visit us</p><p class="ci-val">8 Welbeck Street<br>London W1G 9YQ<br><span style="font-size:12px;color:var(--stone)">Marylebone, Central London</span></p></div></div>
+          <div class="ci-row"><div class="ci-icon">🕐</div><div><p class="ci-lbl">Opening hours</p><p class="ci-val">Tuesday – Saturday<br><span style="font-size:13px;color:var(--stone)">10:00am – 6:00pm</span></p></div></div>
+        </div>
+      </div>
+      <div class="reveal-right">
+        <div class="form-shell">
+          <div id="fw">
+            <h3 class="form-title">Request a callback</h3>
+            <p class="form-sub">We'll call you within one business day to confirm your consultation.</p>
+            <form id="bf" class="form-stack" novalidate>
+              <div><label class="f-label" for="fn">Your name *</label><input class="f-input" id="fn" type="text" placeholder="First and last name" required/></div>
+              <div><label class="f-label" for="fp">Phone number *</label><input class="f-input" id="fp" type="tel" placeholder="07xxx xxxxxx" required/></div>
+              <div><label class="f-label" for="ft">Treatment interest</label>
+                <select class="f-input" id="ft"><option value="">Select a treatment (optional)</option><option>Anti-Wrinkle Treatment</option><option>Dermal Fillers</option><option>Skin Rejuvenation Facial</option><option>Chemical Peel</option><option>Laser Hair Removal</option><option>Not sure yet</option></select>
+              </div>
+              <button type="submit" class="f-submit">Request Free Consultation</button>
+              <p class="f-privacy">By submitting you agree to being contacted about your enquiry. We never share your details.</p>
+            </form>
+          </div>
+          <div id="fs">
+            <div class="success-ring"><svg width="22" height="22" viewBox="0 0 22 22" fill="none"><path d="M4 11l5 5 9-9" stroke="#5E7A6D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+            <h3 style="font-family:var(--serif);font-size:24px;color:var(--deep);margin-bottom:10px">Thank you!</h3>
+            <p style="font-size:14px;color:var(--stone);line-height:1.7">We've received your enquiry and will be in touch within one business day to arrange your free consultation.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="ft-grid">
+      <div>
+        <div class="ft-logo-row"><div class="ft-mark"><svg width="10" height="10" viewBox="0 0 10 10" fill="none"><circle cx="5" cy="5" r="1.8" fill="white"/><path d="M5 1v8M1 5h8" stroke="white" stroke-width="1" stroke-linecap="round" opacity=".35"/></svg></div><div class="ft-name">Lumen Aesthetics &amp; Skin Clinic</div></div>
+        <p class="ft-desc">Nurse-led medical aesthetics in Marylebone, Central London. Natural results. Clinically safe. Always honest.</p>
+        <div class="ft-socials"><a href="#" class="ft-social">Instagram</a><a href="#" class="ft-social">Facebook</a></div>
+      </div>
+      <div>
+        <span class="ft-h">Contact</span>
+        <div class="ft-info"><p class="ft-info-sub">Address</p><p class="ft-info-val">8 Welbeck Street<br>London W1G 9YQ</p></div>
+        <div class="ft-info"><p class="ft-info-sub">Phone</p><p class="ft-info-val"><a href="tel:02079460198">020 7946 0198</a></p></div>
+        <div class="ft-info"><p class="ft-info-sub">Hours</p><p class="ft-info-val">Tue–Sat · 10am–6pm</p></div>
+      </div>
+      <div>
+        <span class="ft-h">Treatments</span>
+        <div class="ft-links"><a href="#treatments">Anti-Wrinkle Treatment</a><a href="#treatments">Dermal Fillers</a><a href="#treatments">Skin Rejuvenation Facials</a><a href="#treatments">Chemical Peels</a><a href="#treatments">Laser Hair Removal</a></div>
+      </div>
+      <div>
+        <span class="ft-h">Credentials</span>
+        <div class="ft-creds">
+          <div class="ft-cred"><span class="ft-ck">✓</span><span class="ft-ct">NMC-Registered Aesthetic Nurse Prescriber</span></div>
+          <div class="ft-cred"><span class="ft-ck">✓</span><span class="ft-ct">8+ Years Clinical Experience</span></div>
+          <div class="ft-cred"><span class="ft-ck">✓</span><span class="ft-ct">Fully Insured &amp; Regulated</span></div>
+          <div class="ft-cred"><span class="ft-ck">✓</span><span class="ft-ct">Premium CE-marked Products Only</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="ft-bar"><p>© 2024 Lumen Aesthetics &amp; Skin Clinic. All rights reserved.</p><p>8 Welbeck Street, London W1G 9YQ · NMC-Registered Practitioner</p></div>
+  </div>
+</footer>
+
+<!-- MOBILE STICKY BAR -->
+<div class="mob-bar" role="navigation" aria-label="Quick contact">
+  <a href="tel:02079460198" class="mob-call">
+    <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M12 9.5c0 .25-.07.5-.2.74-.13.24-.3.46-.5.64-.36.36-.78.54-1.22.54-.27 0-.55-.06-.84-.18-.29-.12-.58-.28-.87-.5L4.5 7.5C4.22 7.22 3.97 6.93 3.75 6.63 3.53 6.33 3.35 6.03 3.2 5.72c-.15-.31-.26-.62-.32-.94C2.82 4.46 2.78 4.15 2.78 3.86c0-.42.1-.82.3-1.18.2-.36.48-.66.87-.9.17-.1.35-.16.54-.16.19 0 .38.06.54.2l1.77 1.77c.15.15.23.32.23.5 0 .15-.06.3-.17.44l-.47.56c.27.5.62 1 1.08 1.46.46.46.96.82 1.5 1.08l.67-.56c.13-.1.28-.15.44-.15.18 0 .35.08.5.23l1.77 1.77c.14.16.2.35.2.57z" fill="#7CB9A0"/></svg>
+    020 7946 0198
+  </a>
+  <a href="#contact" class="mob-book">Book Free Consultation</a>
+</div>
+
+<script>
+// ── PAGE LOADER
+window.addEventListener('load', () => {
+  setTimeout(() => document.getElementById('loader').classList.add('done'), 600);
+});
+
+// ── STICKY HEADER
+const hdr = document.getElementById('hdr');
+window.addEventListener('scroll', () => hdr.classList.toggle('scrolled', window.scrollY > 28), { passive: true });
+
+// ── MOBILE MENU
+const menuBtn = document.getElementById('menuBtn');
+const mobNav = document.getElementById('mobNav');
+menuBtn.addEventListener('click', () => {
+  const open = menuBtn.classList.toggle('open');
+  mobNav.classList.toggle('open', open);
+  document.body.style.overflow = open ? 'hidden' : '';
+});
+document.querySelectorAll('.mob-link, .mob-nav-cta a').forEach(a => {
+  a.addEventListener('click', () => {
+    menuBtn.classList.remove('open');
+    mobNav.classList.remove('open');
+    document.body.style.overflow = '';
+  });
+});
+
+// ── SCROLL REVEAL (all types)
+const revealSelectors = '.reveal,.reveal-left,.reveal-right,.reveal-scale';
+const ro = new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); ro.unobserve(e.target); } });
+}, { threshold: 0.06, rootMargin: '0px 0px -48px 0px' });
+document.querySelectorAll(revealSelectors).forEach(el => ro.observe(el));
+
+// ── COUNTER ANIMATION
+function animateCount(el) {
+  const target = parseInt(el.dataset.target);
+  const suffix = el.dataset.suffix || '';
+  const duration = 1600;
+  const start = performance.now();
+  const step = ts => {
+    const progress = Math.min((ts - start) / duration, 1);
+    const eased = 1 - Math.pow(1 - progress, 3);
+    const val = Math.round(eased * target);
+    el.textContent = (target >= 1000 ? (val >= 1000 ? Math.floor(val/1000)+',' + String(val%1000).padStart(3,'0') : val) : val) + suffix;
+    if (progress < 1) requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
+}
+const counterObs = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      animateCount(e.target);
+      counterObs.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.5 });
+document.querySelectorAll('.count-target').forEach(el => counterObs.observe(el));
+
+// ── MARQUEE BAR
+const mqItems = [
+  { emoji:'🏥', text:'NMC-Registered Nurse Prescriber', badge:'Verified' },
+  { emoji:'⭐', text:'4.9★ Patient Rating', badge:'200+ Reviews' },
+  { emoji:'✦',  text:'8+ Years in Practice', badge:'' },
+  { emoji:'🔒', text:'Fully Insured & Regulated', badge:'CE-marked' },
+  { emoji:'🎁', text:'Free Initial Consultation', badge:'No Obligation' },
+  { emoji:'💉', text:'2,000+ Treatments Performed', badge:'' },
+  { emoji:'🌿', text:'Natural Results Philosophy', badge:'Always' },
+  { emoji:'📍', text:'Welbeck Street, Marylebone', badge:'W1G' },
+];
+function buildMq(id) {
+  const el = document.getElementById(id);
+  [...mqItems, ...mqItems].forEach(({ emoji, text, badge }) => {
+    const d = document.createElement('div');
+    d.className = 'mq-item';
+    d.innerHTML = `<span style="font-size:15px">${emoji}</span><span class="mq-text">${text}</span>${badge ? `<span class="mq-badge">${badge}</span>` : ''}<span class="mq-dot"></span>`;
+    el.appendChild(d);
+  });
+}
+buildMq('mq1'); buildMq('mq2');
+
+// ── REVIEWS STRIP
+const rvData = [
+  { name:'Sarah M.', treat:'Anti-Wrinkle Treatment', img:'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=80&h=80&fit=crop&crop=face&auto=format&q=80', text:'I look like myself, just more rested. The nurse took time to understand exactly what I wanted — nothing dramatic. I\'d been nervous about injectables for years and now I\'d never go anywhere else.' },
+  { name:'Emma K.', treat:'Dermal Fillers', img:'https://images.unsplash.com/photo-1489424731084-a5d8b219a5bb?w=80&h=80&fit=crop&crop=face&auto=format&q=80', text:'My friends noticed I looked well — nobody guessed. The results are so natural I couldn\'t believe it. I\'d tried another clinic before and the difference in skill level is immediately apparent.' },
+  { name:'Priya R.', treat:'Skin Rejuvenation', img:'https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=80&h=80&fit=crop&crop=face&auto=format&q=80', text:'After a course of three treatments, the difference is remarkable — brighter, more even skin. Three people have asked what I\'ve changed in my skincare. Couldn\'t recommend more highly.' },
+  { name:'Catherine L.', treat:'Chemical Peel', img:'https://images.unsplash.com/photo-1502685104226-ee32379fefbe?w=80&h=80&fit=crop&crop=face&auto=format&q=80', text:'The consultation alone was worth the visit. She spotted a concern I hadn\'t mentioned and recommended something more suitable than what I\'d asked for. That kind of honesty is everything.' },
+  { name:'Jade T.', treat:'Laser Hair Removal', img:'https://images.unsplash.com/photo-1544717305-2782549b5136?w=80&h=80&fit=crop&crop=face&auto=format&q=80', text:'Six sessions in — 90%+ reduction. Far more comfortable than every other place I\'d tried. The clinic is beautifully calm and I always feel completely looked-after. Life-changing honestly.' },
+];
+const strip = document.getElementById('rv-strip');
+[...rvData, ...rvData].forEach(({ name, treat, img, text }) => {
+  const c = document.createElement('div');
+  c.className = 'rv-card';
+  c.innerHTML = `<div class="rv-top"><div class="rv-avatar"><img src="${img}" alt="${name}" loading="lazy"/></div><div><div class="rv-name">${name}</div><div class="rv-treat">${treat}</div></div><span class="rv-card-stars">★★★★★</span></div><p class="rv-text">"${text}"</p>`;
+  strip.appendChild(c);
+});
+
+// ── FAQ ACCORDION
+document.querySelectorAll('.faq-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const isOpen = btn.getAttribute('aria-expanded') === 'true';
+    document.querySelectorAll('.faq-btn').forEach(b => { b.setAttribute('aria-expanded','false'); b.nextElementSibling.classList.remove('open'); });
+    if (!isOpen) { btn.setAttribute('aria-expanded','true'); btn.nextElementSibling.classList.add('open'); }
+  });
+});
+
+// ── CONTACT FORM
+document.getElementById('bf').addEventListener('submit', e => {
+  e.preventDefault();
+  document.getElementById('fw').style.display = 'none';
+  document.getElementById('fs').classList.add('show');
+});
+</script>
+</body>
+</html>
